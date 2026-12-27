@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#dcecf8">
+
+    <title>a small gift for you.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MUSIC FROM YOUR VIDEO -->
+    <video id="myMusic" loop playsinline preload="auto">
+        <source src="lagu.mp4" type="video/mp4">
+    </video>
+
+    <!-- FLOATING DECORATION -->
+    <div class="floating floating-one">♡</div>
+    <div class="floating floating-two">✿</div>
+    <div class="floating floating-three">୨୧</div>
+    <div class="floating floating-four">♡</div>
+
+
+    <!-- COVER PAGE -->
+    <section class="cover" id="cover">
+
+        <div class="cover-card">
+
+            <div class="top-ribbon">୨୧</div>
+
+            <span class="eyebrow">
+                A LITTLE GIFT FOR YOU
+            </span>
+
+            <div class="cover-flower">🩵</div>
+
+            <h1>
+                a small gift<br>
+                for you.
+            </h1>
+
+            <div class="cover-divider">
+                ♡ ───── ♡
+            </div>
+
+            <p>
+                a little something<br>
+                from someone who thinks<br>
+                you're pretty special.
+            </p>
+
+            <div class="cover-date">
+                27 DECEMBER 2026
+            </div>
+
+            <button class="start-button" onclick="startWebsite()">
+                OPEN YOUR GIFT ♡
+            </button>
+
+            <span class="cover-footer">
+                made with love by komandan lio
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main id="mainContent" style="display:none;">
+
+
+        <!-- WELCOME -->
+        <section class="welcome section">
+
+            <span class="eyebrow">
+                HELLO, MY DEAR KAEL!
+            </span>
+
+            <h2>
+                A little corner<br>
+                just for you ♡
+            </h2>
+
+            <p>
+                Hi, Kael! I made something special.
+                So, take your time and enjoy every little page.
+            </p>
+
+            <div class="cute-sticker">
+                ૮ ˶ᵔ ᵕ ᵔ˶ ა
+            </div>
+
+            <div class="date-pill">
+                ୨୧ &nbsp; 27.12.2026 &nbsp; ୨୧
+            </div>
+
+        </section>
+
+
+        <!-- MUSIC SECTION -->
+        <section class="music-section section">
+
+            <span class="eyebrow">
+                A SONG FOR YOU
+            </span>
+
+            <h2>Our Little Melody ♫</h2>
+
+            <p>
+                because some songs feel a little more special.
+            </p>
+
+            <div class="music-card">
+
+                <div class="music-disc">♫</div>
+
+                <div class="music-info">
+
+                    <span>NOW PLAYING</span>
+
+                    <h3>A Special Song</h3>
+
+                    <p>dedicated to kael ♡</p>
+
+                </div>
+
+                <button
+                    class="music-button"
+                    id="musicButton"
+                    onclick="toggleMusic()">
+                    ❚❚
+                </button>
+
+            </div>
+
+            <span class="music-caption">
+                ♪ a little melody, a little happiness.
+            </span>
+
+        </section>
+
+
+        <!-- LETTER SECTION -->
+        <section class="letter-section section">
+
+            <span class="eyebrow">
+                A LETTER FROM MY HEART
+            </span>
+
+            <h2>Dear, Babee ♡</h2>
+
+            <p class="section-subtitle">
+                five little letters, all for you.
+            </p>
+
+            <div class="letter-card">
+
+                <div class="letter-decoration">
+                    ୨୧
+                </div>
+
+                <span class="letter-page" id="slideNumber">
+                    PAGE 01 / 05
+                </span>
+
+                <div class="letter-sticker" id="slideSticker">
+                    🩵
+                </div>
+
+                <h3 id="slideTitle">
+                    A Little Apology
+                </h3>
+
+                <p id="slideText">
+                    Hai, I'm so sorry...
+                </p>
+
+                <div class="letter-sign">
+                    with love, komandan lio ♡
+                </div>
+
+            </div>
+
+            <div class="slide-buttons">
+
+                <button onclick="previousSlide()">
+                    ← BACK
+                </button>
+
+                <span id="pageNumber">
+                    1 / 5
+                </span>
+
+                <button onclick="nextSlide()">
+                    NEXT →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery-section section">
+
+            <span class="eyebrow">
+                LITTLE MOMENTS
+            </span>
+
+            <h2>Our Tiny Gallery ♡</h2>
+
+            <p class="section-subtitle">
+                twelve little spaces for lovely memories.
+            </p>
+
+            <div class="gallery-heading">
+                ✿ A LITTLE COLLECTION ✿
+            </div>
+
+            <div class="gallery">
+
+                <div class="photo-card">
+                    <img src="foto1.jpg" alt="Memory 1">
+                    <span>♡ memory no. 01</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto2.jpg" alt="Memory 2">
+                    <span>♡ memory no. 02</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto3.jpg" alt="Memory 3">
+                    <span>♡ memory no. 03</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto4.jpg" alt="Memory 4">
+                    <span>♡ memory no. 04</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto5.jpg" alt="Memory 5">
+                    <span>♡ memory no. 05</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto6.jpg" alt="Memory 6">
+                    <span>♡ memory no. 06</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto7.jpg" alt="Memory 7">
+                    <span>♡ memory no. 07</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto8.jpg" alt="Memory 8">
+                    <span>♡ memory no. 08</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto9.jpg" alt="Memory 9">
+                    <span>♡ memory no. 09</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto10.jpg" alt="Memory 10">
+                    <span>♡ memory no. 10</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto11.jpg" alt="Memory 11">
+                    <span>♡ memory no. 11</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="foto12.jpg" alt="Memory 12">
+                    <span>♡ memory no. 12</span>
+                </div>
+
+            </div>
+
+            <div class="gallery-bottom">
+                ૮ ˶ᵔ ᵕ ᵔ˶ ა
+
+                <span>
+                    every little moment deserves a place.
+                </span>
+            </div>
+
+        </section>
+
+
+        <!-- CLOSING -->
+        <section class="closing section">
+
+            <div class="closing-cloud">
+                ☁️
+            </div>
+
+            <span class="eyebrow">
+                A FINAL LITTLE NOTE
+            </span>
+
+            <h2>
+                You're My<br>
+                Favorite Little<br>
+                Surprise ♡
+            </h2>
+
+            <p>
+                I hope this little gift makes you smile.
+                Never forget that you deserve all the
+                lovely things in this world.
+            </p>
+
+            <div class="closing-sticker">
+                🩵
+            </div>
+
+            <div class="closing-sign">
+                sincerely yours,<br>
+                <strong>komandan lio</strong>
+            </div>
+
+            <div class="closing-date">
+                27 DECEMBER 2026
+            </div>
+
+            <div class="final-heart">
+                ♡ ୨୧ ♡
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            made with love & a little bit of magic.
+            <br>
+            © 2026 — komandan lio
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // START WEBSITE
+
+        const music = document.getElementById("myMusic");
+
+        function startWebsite() {
+
+            document.getElementById("cover").style.display = "none";
+
+            document.getElementById("mainContent").style.display = "block";
+
+            window.scrollTo(0, 0);
+
+            music.play().then(() => {
+
+                document.getElementById("musicButton").innerText = "❚❚";
+
+            }).catch(() => {
+
+                document.getElementById("musicButton").innerText = "▶";
+
+            });
+
+        }
+
+
+        // MUSIC CONTROL
+
+        function toggleMusic() {
+
+            const button = document.getElementById("musicButton");
+
+            if (music.paused) {
+
+                music.play();
+
+                button.innerText = "❚❚";
+
+            } else {
+
+                music.pause();
+
+                button.innerText = "▶";
+
+            }
+
+        }
+
+
+        // LETTER SLIDES
+
+        const slides = [
+
+            {
+                title: "A Little Apology",
+                sticker: "🥺",
+                text: `hai, I'm so sorry kalo kesan nya aku kayak lupa hari spesial ini. jujur aku udah lama banget nunggu moment ini, moment aku rayain hari ini sama kamu. i'm sorry untuk segalag sifat dan kelakuan aku selama satu bulan ini yang bikin kamu kesel, emosi, bahkan bad mood. aku juga mau minta maaf karena gengsi aku yang bikin kamu bingung sama aku.`
+            },
+
+            {
+                title: "Happy Monthsarry!",
+                sticker: "🎀",
+                text: `happy monthsarry, babee. aku ga nyangka kita bisa sampe sekarang, dari banyak nya masalah, rintangan yang sempet bikin hubungan kita renggang, dan aku yang kadang suka ngambil keputusan sendiri tanpa mikirin kamu, ternyata kita bisa bertahan sampai sejauh ini. aku bener bener bangga sama aku yang udah berusaha pertahanin hubungan kita.`
+            },
+
+            {
+                title: "Remember When?",
+                sticker: "🧸",
+                text: `aku masih inget awal awal kita ketemu dulu, sempet kaget karena kamu tiba tiba chat akuu, terlebih dengan perlakuan kamu ke aku dulu. maaf dulu sempet ada rencana buat block kamu, maaf juga dulu aku sempet ada rencana buat ga ngegubris semua chat kamu. jujur aja aku masih agak takut dulu, aku masih agak takut buat deket sama orang baru, saat itu aku lagi di masa buat pengen single aja dulu. dari semua kejadian yang aku alami, perkataan orang orang yang masih kebayang di kepala akuu, dan saat itu aku masih terlalu ngikutin apa kata temen (ga bisa mandiri). i'm sorry for that.`
+            },
+
+            {
+                title: "Look At Us Now!",
+                sticker: "🤍",
+                text: `tapi hadir nya kamu, aku yang nekat Nerima kamu, dan bikin kita sampe sejauh ini. aku bener bener ga nyangka, terlebih lagi dari kandas nya hubungan aku yang lumayan lama itu yang bikin aku mutusin buat ga punya pacar lagi, justru kamu hadir. yang awal nya aku mau coba coba aja, justru malah nyaman. kamu tau? aku sempet di maki maki temen aku gara gara aku nerima kamuu. soal nya kata temen aku, dulu kamu vibes nya mokondo banget, tiba tiba manggil sayang, tiba tiba ngedeketin, temen aku sampe bilang "kalo sampe kamu masih respon dia, kita ga usah temenan aja" tapi justru sekarang malah pacaran. gimana ya kalo aku tengil ke temen temen aku sekarang, panas ga ya mereka.`
+            },
+
+            {
+                title: "One More Thing, Babee",
+                sticker: "💗",
+                text: `jujur, aku seneng banget bisa ketemu kamu, aku bersyukur banget ga ngikutin apa kata temen aku dulu. coba aja kalo aku ikutin apa kata temen aku, tapi kita ga sampe kayak gini. sekali lagi, happy monthsarry sayanggg. makasii karena sudaa mau terima aku yang masih banyak kurang nya iniiii, makasii juga udaa ngajari aku buat gimana seharus nya aku bersikap ke kamu, walaupun masih agak gengsi hehee. love uuu ❤️❤️`
+            }
+
+        ];
+
+
+        let currentSlide = 0;
+
+
+        function showSlide() {
+
+            document.getElementById("slideTitle").innerText =
+                slides[currentSlide].title;
+
+            document.getElementById("slideText").innerText =
+                slides[currentSlide].text;
+
+            document.getElementById("slideSticker").innerText =
+                slides[currentSlide].sticker;
+
+            document.getElementById("slideNumber").innerText =
+                "PAGE " +
+                String(currentSlide + 1).padStart(2, "0") +
+                " / 05";
+
+            document.getElementById("pageNumber").innerText =
+                (currentSlide + 1) + " / 5";
+
+        }
+
+
+        function nextSlide() {
+
+            if (currentSlide < slides.length - 1) {
+
+                currentSlide++;
+
+            } else {
+
+                currentSlide = 0;
+
+            }
+
+            showSlide();
+
+        }
+
+
+        function previousSlide() {
+
+            if (currentSlide > 0) {
+
+                currentSlide--;
+
+            } else {
+
+                currentSlide = slides.length - 1;
+
+            }
+
+            showSlide();
+
+        }
+
+    </script>
+
+</body>
+</html>
